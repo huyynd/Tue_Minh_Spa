@@ -1,0 +1,5 @@
+client-assets/*
+!client-assets/.gitkeep
+node_modules/
+dist/
+.env*
