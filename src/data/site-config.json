@@ -1,12 +1,16 @@
 {
   "demoNotice": "Website DEMO presale — toàn bộ tên shop, SĐT, địa chỉ, giá và đơn hàng là dữ liệu mẫu.",
-  "activeIndustry": "fnb-restaurant",
+  "activeIndustry": "spa-beauty",
   "sites": [
     {
       "industry": "fnb-restaurant",
       "activeModule": "FoodMenu",
       "framePreset": "square",
-      "theme": { "primaryColor": "#c2410c", "accentColor": "#f59e0b", "backgroundStyle": "warm" },
+      "theme": {
+        "primaryColor": "#c2410c",
+        "accentColor": "#f59e0b",
+        "backgroundStyle": "warm"
+      },
       "brand": {
         "name": "Bếp Nhà Mây (DEMO)",
         "slogan": "Cơm nhà nóng hổi – giao tận nơi trong 30 phút",
@@ -33,29 +37,92 @@
               "name": "Cơm tấm sườn bì chả",
               "price": 55000,
               "badge": "Bán chạy",
-              "images": ["ph:Cơm tấm sườn|#c2410c|#fbbf24", "ph:Sườn nướng than|#9a3412|#f59e0b", "ph:Đồ chua – mỡ hành|#ea580c|#fde68a"],
+              "images": [
+                "ph:Cơm tấm sườn|#c2410c|#fbbf24",
+                "ph:Sườn nướng than|#9a3412|#f59e0b",
+                "ph:Đồ chua – mỡ hành|#ea580c|#fde68a"
+              ],
               "shortDesc": "Sườn cốt lết nướng than thơm lừng, bì chả nhà làm, kèm mỡ hành và nước mắm pha chuẩn vị.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "10–12 phút" }, { "label": "Khẩu phần", "value": "1 người" }],
-              "variants": [{ "name": "Phần", "options": ["Thường", "Đặc biệt (+trứng)"] }]
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "10–12 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "1 người"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Phần",
+                  "options": [
+                    "Thường",
+                    "Đặc biệt (+trứng)"
+                  ]
+                }
+              ]
             },
             {
               "id": "bun-bo-hue",
               "name": "Bún bò Huế",
               "price": 60000,
-              "images": ["ph:Bún bò Huế|#b91c1c|#f97316", "ph:Nước dùng sả ớt|#dc2626|#fdba74", "ph:Chả cua – giò heo|#991b1b|#fcd34d"],
+              "images": [
+                "ph:Bún bò Huế|#b91c1c|#f97316",
+                "ph:Nước dùng sả ớt|#dc2626|#fdba74",
+                "ph:Chả cua – giò heo|#991b1b|#fcd34d"
+              ],
               "shortDesc": "Nước dùng hầm xương 8 tiếng, thơm sả ruốc, đầy đủ bắp bò, giò heo và chả cua.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "8–10 phút" }, { "label": "Khẩu phần", "value": "1 người" }],
-              "variants": [{ "name": "Phần", "options": ["Thường", "Đặc biệt"] }]
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "8–10 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "1 người"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Phần",
+                  "options": [
+                    "Thường",
+                    "Đặc biệt"
+                  ]
+                }
+              ]
             },
             {
               "id": "pho-bo",
               "name": "Phở bò tái nạm",
               "price": 65000,
               "badge": "Món mới",
-              "images": ["ph:Phở bò tái nạm|#a16207|#fde047", "ph:Bánh phở tươi|#ca8a04|#fef3c7", "ph:Rau thơm ăn kèm|#65a30d|#fef08a"],
+              "images": [
+                "ph:Phở bò tái nạm|#a16207|#fde047",
+                "ph:Bánh phở tươi|#ca8a04|#fef3c7",
+                "ph:Rau thơm ăn kèm|#65a30d|#fef08a"
+              ],
               "shortDesc": "Nước phở trong, ngọt thanh từ xương ống, bò tái mềm và nạm giòn sần sật.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "8 phút" }, { "label": "Khẩu phần", "value": "1 người" }],
-              "variants": [{ "name": "Phần", "options": ["Thường", "Đặc biệt"] }]
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "8 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "1 người"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Phần",
+                  "options": [
+                    "Thường",
+                    "Đặc biệt"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -70,19 +137,53 @@
               "price": 159000,
               "originalPrice": 185000,
               "badge": "Tiết kiệm",
-              "images": ["ph:Combo 2 người|#c2410c|#facc15", "ph:2 món chính + 2 nước|#ea580c|#fef08a"],
+              "images": [
+                "ph:Combo 2 người|#c2410c|#facc15",
+                "ph:2 món chính + 2 nước|#ea580c|#fef08a"
+              ],
               "shortDesc": "2 món chính tự chọn + 2 trà đào cam sả. Hợp bữa trưa văn phòng.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "15 phút" }, { "label": "Khẩu phần", "value": "2 người" }],
-              "variants": [{ "name": "Món chính", "options": ["Cơm tấm", "Bún bò", "Phở bò", "Mix"] }]
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "15 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "2 người"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Món chính",
+                  "options": [
+                    "Cơm tấm",
+                    "Bún bò",
+                    "Phở bò",
+                    "Mix"
+                  ]
+                }
+              ]
             },
             {
               "id": "combo-gia-dinh",
               "name": "Combo gia đình 4 người",
               "price": 299000,
               "originalPrice": 350000,
-              "images": ["ph:Combo gia đình|#9a3412|#fbbf24", "ph:Mâm cơm 4 người|#c2410c|#fde68a"],
+              "images": [
+                "ph:Combo gia đình|#9a3412|#fbbf24",
+                "ph:Mâm cơm 4 người|#c2410c|#fde68a"
+              ],
               "shortDesc": "4 phần món chính + 1 đĩa rau xào + 4 chè khúc bạch tráng miệng.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "20 phút" }, { "label": "Khẩu phần", "value": "4 người" }],
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "20 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "4 người"
+                }
+              ],
               "variants": []
             }
           ]
@@ -96,18 +197,50 @@
               "id": "tra-dao",
               "name": "Trà đào cam sả",
               "price": 35000,
-              "images": ["ph:Trà đào cam sả|#f97316|#fde68a", "ph:Đào miếng giòn|#fb923c|#fef3c7"],
+              "images": [
+                "ph:Trà đào cam sả|#f97316|#fde68a",
+                "ph:Đào miếng giòn|#fb923c|#fef3c7"
+              ],
               "shortDesc": "Trà ủ lạnh, đào miếng giòn, thơm sả – giải nhiệt tức thì.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "3 phút" }, { "label": "Dung tích", "value": "500 ml" }],
-              "variants": [{ "name": "Size", "options": ["M", "L (+5.000đ)"] }]
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "3 phút"
+                },
+                {
+                  "label": "Dung tích",
+                  "value": "500 ml"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "M",
+                    "L (+5.000đ)"
+                  ]
+                }
+              ]
             },
             {
               "id": "che-khuc-bach",
               "name": "Chè khúc bạch",
               "price": 30000,
-              "images": ["ph:Chè khúc bạch|#f59e0b|#fffbeb", "ph:Hạnh nhân – vải|#fbbf24|#fef9c3"],
+              "images": [
+                "ph:Chè khúc bạch|#f59e0b|#fffbeb",
+                "ph:Hạnh nhân – vải|#fbbf24|#fef9c3"
+              ],
               "shortDesc": "Khúc bạch mềm mịn, vải thiều và hạnh nhân rang thơm bùi.",
-              "specs": [{ "label": "Thời gian chuẩn bị", "value": "2 phút" }, { "label": "Khẩu phần", "value": "1 ly" }],
+              "specs": [
+                {
+                  "label": "Thời gian chuẩn bị",
+                  "value": "2 phút"
+                },
+                {
+                  "label": "Khẩu phần",
+                  "value": "1 ly"
+                }
+              ],
               "variants": []
             }
           ]
@@ -115,11 +248,41 @@
       ],
       "moduleConfig": {
         "food": {
-          "tasteNotes": ["Ít cay", "Nhiều cay", "Không hành", "Không rau", "Ít đá", "Ít ngọt", "Đóng hộp riêng"],
-          "toppings": [{ "name": "Thêm trứng ốp la", "price": 8000 }, { "name": "Thêm chả", "price": 12000 }, { "name": "Thêm thịt bò", "price": 20000 }],
+          "tasteNotes": [
+            "Ít cay",
+            "Nhiều cay",
+            "Không hành",
+            "Không rau",
+            "Ít đá",
+            "Ít ngọt",
+            "Đóng hộp riêng"
+          ],
+          "toppings": [
+            {
+              "name": "Thêm trứng ốp la",
+              "price": 8000
+            },
+            {
+              "name": "Thêm chả",
+              "price": 12000
+            },
+            {
+              "name": "Thêm thịt bò",
+              "price": 20000
+            }
+          ],
           "prepTimeMinutes": 15,
           "maxGuests": 20,
-          "bookingSlots": ["11:00", "11:30", "12:00", "17:30", "18:00", "18:30", "19:00", "19:30"]
+          "bookingSlots": [
+            "11:00",
+            "11:30",
+            "12:00",
+            "17:30",
+            "18:00",
+            "18:30",
+            "19:00",
+            "19:30"
+          ]
         }
       }
     },
@@ -127,7 +290,11 @@
       "industry": "fashion-retail",
       "activeModule": "FashionGrid",
       "framePreset": "portrait",
-      "theme": { "primaryColor": "#1c1917", "accentColor": "#a8a29e", "backgroundStyle": "minimal" },
+      "theme": {
+        "primaryColor": "#1c1917",
+        "accentColor": "#a8a29e",
+        "backgroundStyle": "minimal"
+      },
       "brand": {
         "name": "Linen Studio (DEMO)",
         "slogan": "Tối giản – thoáng mát – dễ phối",
@@ -155,19 +322,88 @@
               "price": 349000,
               "originalPrice": 420000,
               "badge": "Bán chạy",
-              "images": ["ph:Sơ mi linen – mặt trước|#e7e5e4|#a8a29e", "ph:Sơ mi linen – mặt sau|#d6d3d1|#78716c", "ph:Chi tiết cúc gỗ|#f5f5f4|#a8a29e"],
+              "images": [
+                "ph:Sơ mi linen – mặt trước|#e7e5e4|#a8a29e",
+                "ph:Sơ mi linen – mặt sau|#d6d3d1|#78716c",
+                "ph:Chi tiết cúc gỗ|#f5f5f4|#a8a29e"
+              ],
               "shortDesc": "Linen pha cotton thoáng mát, phom suông nhẹ, mặc đi làm hay đi chơi đều đẹp.",
-              "specs": [{ "label": "Chất liệu", "value": "55% linen, 45% cotton" }, { "label": "Phom dáng", "value": "Suông" }, { "label": "Giặt", "value": "Giặt tay, không vắt mạnh" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Trắng ngà", "Be", "Xanh rêu"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "55% linen, 45% cotton"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Suông"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt tay, không vắt mạnh"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Trắng ngà",
+                    "Be",
+                    "Xanh rêu"
+                  ]
+                }
+              ]
             },
             {
               "id": "ao-thun-basic",
               "name": "Áo thun cotton basic",
               "price": 199000,
-              "images": ["ph:Áo thun basic|#fafaf9|#d6d3d1", "ph:Áo thun – màu đen|#44403c|#a8a29e"],
+              "images": [
+                "ph:Áo thun basic|#fafaf9|#d6d3d1",
+                "ph:Áo thun – màu đen|#44403c|#a8a29e"
+              ],
               "shortDesc": "Cotton 100% định lượng 220gsm, dày dặn không xù, cổ bo giữ form.",
-              "specs": [{ "label": "Chất liệu", "value": "100% cotton 220gsm" }, { "label": "Phom dáng", "value": "Regular" }, { "label": "Giặt", "value": "Giặt máy chế độ nhẹ" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Trắng", "Đen", "Xám"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "100% cotton 220gsm"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Regular"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt máy chế độ nhẹ"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Trắng",
+                    "Đen",
+                    "Xám"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -180,19 +416,85 @@
               "id": "quan-ong-suong",
               "name": "Quần ống suông linen",
               "price": 399000,
-              "images": ["ph:Quần ống suông|#d6d3d1|#57534e", "ph:Lưng chun sau|#e7e5e4|#78716c"],
+              "images": [
+                "ph:Quần ống suông|#d6d3d1|#57534e",
+                "ph:Lưng chun sau|#e7e5e4|#78716c"
+              ],
               "shortDesc": "Lưng cạp cao, ống rộng thanh lịch, che khuyết điểm và kéo dài chân.",
-              "specs": [{ "label": "Chất liệu", "value": "Linen bột" }, { "label": "Phom dáng", "value": "Ống suông, cạp cao" }, { "label": "Giặt", "value": "Giặt tay" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Be", "Đen"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Linen bột"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Ống suông, cạp cao"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt tay"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Be",
+                    "Đen"
+                  ]
+                }
+              ]
             },
             {
               "id": "short-kaki",
               "name": "Quần short kaki",
               "price": 259000,
-              "images": ["ph:Short kaki|#a8a29e|#e7e5e4", "ph:Túi hông|#78716c|#d6d3d1"],
+              "images": [
+                "ph:Short kaki|#a8a29e|#e7e5e4",
+                "ph:Túi hông|#78716c|#d6d3d1"
+              ],
               "shortDesc": "Kaki co giãn nhẹ, dài ngang đùi, năng động cho cuối tuần.",
-              "specs": [{ "label": "Chất liệu", "value": "Kaki cotton co giãn" }, { "label": "Phom dáng", "value": "Regular" }, { "label": "Giặt", "value": "Giặt máy" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Kem", "Rêu"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Kaki cotton co giãn"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Regular"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt máy"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Kem",
+                    "Rêu"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -206,20 +508,87 @@
               "name": "Váy midi linen thắt eo",
               "price": 459000,
               "badge": "Mới về",
-              "images": ["ph:Váy midi|#f5f5f4|#a8a29e", "ph:Dây thắt eo|#e7e5e4|#57534e", "ph:Tà váy xòe|#fafaf9|#d6d3d1"],
+              "images": [
+                "ph:Váy midi|#f5f5f4|#a8a29e",
+                "ph:Dây thắt eo|#e7e5e4|#57534e",
+                "ph:Tà váy xòe|#fafaf9|#d6d3d1"
+              ],
               "shortDesc": "Dáng xòe nhẹ, dây thắt eo tôn vòng hai, dài qua gối thanh lịch.",
-              "specs": [{ "label": "Chất liệu", "value": "Linen" }, { "label": "Phom dáng", "value": "Xòe chữ A" }, { "label": "Giặt", "value": "Giặt tay" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Trắng", "Be"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Linen"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Xòe chữ A"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt tay"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Trắng",
+                    "Be"
+                  ]
+                }
+              ]
             },
             {
               "id": "set-blazer",
               "name": "Set blazer + quần âu",
               "price": 699000,
               "originalPrice": 820000,
-              "images": ["ph:Set blazer|#292524|#78716c", "ph:Blazer – chi tiết|#44403c|#a8a29e"],
+              "images": [
+                "ph:Set blazer|#292524|#78716c",
+                "ph:Blazer – chi tiết|#44403c|#a8a29e"
+              ],
               "shortDesc": "Set công sở thanh lịch, vải tuyết mưa đứng phom, ít nhăn.",
-              "specs": [{ "label": "Chất liệu", "value": "Tuyết mưa" }, { "label": "Phom dáng", "value": "Blazer dáng suông" }, { "label": "Giặt", "value": "Giặt khô / giặt tay" }],
-              "variants": [{ "name": "Size", "options": ["S", "M", "L", "XL"] }, { "name": "Màu", "options": ["Đen", "Be"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Tuyết mưa"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Blazer dáng suông"
+                },
+                {
+                  "label": "Giặt",
+                  "value": "Giặt khô / giặt tay"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Size",
+                  "options": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Đen",
+                    "Be"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -232,10 +601,30 @@
               "id": "tui-tote",
               "name": "Túi tote canvas",
               "price": 189000,
-              "images": ["ph:Túi tote canvas|#e7e5e4|#78716c", "ph:Ngăn trong|#d6d3d1|#a8a29e"],
+              "images": [
+                "ph:Túi tote canvas|#e7e5e4|#78716c",
+                "ph:Ngăn trong|#d6d3d1|#a8a29e"
+              ],
               "shortDesc": "Canvas dày, có ngăn khóa kéo bên trong, vừa laptop 14 inch.",
-              "specs": [{ "label": "Chất liệu", "value": "Canvas 16oz" }, { "label": "Kích thước", "value": "38 x 35 x 10 cm" }],
-              "variants": [{ "name": "Màu", "options": ["Kem", "Đen"] }]
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Canvas 16oz"
+                },
+                {
+                  "label": "Kích thước",
+                  "value": "38 x 35 x 10 cm"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Kem",
+                    "Đen"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -244,10 +633,34 @@
         "fashion": {
           "sizeNote": "Bảng size tham khảo cho phom suông/regular. Nếu thích mặc ôm hãy chọn nhỏ hơn 1 size.",
           "sizeChart": [
-            { "size": "S", "heightMin": 148, "heightMax": 158, "weightMin": 38, "weightMax": 47 },
-            { "size": "M", "heightMin": 155, "heightMax": 165, "weightMin": 46, "weightMax": 55 },
-            { "size": "L", "heightMin": 162, "heightMax": 172, "weightMin": 54, "weightMax": 64 },
-            { "size": "XL", "heightMin": 168, "heightMax": 182, "weightMin": 63, "weightMax": 78 }
+            {
+              "size": "S",
+              "heightMin": 148,
+              "heightMax": 158,
+              "weightMin": 38,
+              "weightMax": 47
+            },
+            {
+              "size": "M",
+              "heightMin": 155,
+              "heightMax": 165,
+              "weightMin": 46,
+              "weightMax": 55
+            },
+            {
+              "size": "L",
+              "heightMin": 162,
+              "heightMax": 172,
+              "weightMin": 54,
+              "weightMax": 64
+            },
+            {
+              "size": "XL",
+              "heightMin": 168,
+              "heightMax": 182,
+              "weightMin": 63,
+              "weightMax": 78
+            }
           ]
         }
       }
@@ -256,7 +669,11 @@
       "industry": "auto-parts",
       "activeModule": "AutoFinder",
       "framePreset": "square",
-      "theme": { "primaryColor": "#1e3a8a", "accentColor": "#dc2626", "backgroundStyle": "metal" },
+      "theme": {
+        "primaryColor": "#1e3a8a",
+        "accentColor": "#dc2626",
+        "backgroundStyle": "metal"
+      },
       "brand": {
         "name": "AutoCare Pro (DEMO)",
         "slogan": "Phụ kiện chuẩn form – lắp đặt chuẩn kỹ thuật",
@@ -284,18 +701,63 @@
               "price": 1890000,
               "originalPrice": 2290000,
               "badge": "Bán chạy",
-              "images": ["ph:Camera hành trình 4K|#1e3a8a|#64748b", "ph:Góc quay 170°|#1e40af|#94a3b8", "ph:App xem trên điện thoại|#172554|#cbd5e1"],
+              "images": [
+                "ph:Camera hành trình 4K|#1e3a8a|#64748b",
+                "ph:Góc quay 170°|#1e40af|#94a3b8",
+                "ph:App xem trên điện thoại|#172554|#cbd5e1"
+              ],
               "shortDesc": "Ghi hình 4K sắc nét ngày đêm, WiFi xem trực tiếp trên điện thoại, cảnh báo va chạm khi đỗ.",
-              "specs": [{ "label": "Độ phân giải", "value": "4K 2160p" }, { "label": "Góc quay", "value": "170°" }, { "label": "Thẻ nhớ", "value": "Tối đa 256GB" }, { "label": "Bảo hành", "value": "12 tháng 1 đổi 1" }],
-              "variants": [{ "name": "Phiên bản", "options": ["Chỉ cam trước", "Trước + sau (+600.000đ)"] }]
+              "specs": [
+                {
+                  "label": "Độ phân giải",
+                  "value": "4K 2160p"
+                },
+                {
+                  "label": "Góc quay",
+                  "value": "170°"
+                },
+                {
+                  "label": "Thẻ nhớ",
+                  "value": "Tối đa 256GB"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "12 tháng 1 đổi 1"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Phiên bản",
+                  "options": [
+                    "Chỉ cam trước",
+                    "Trước + sau (+600.000đ)"
+                  ]
+                }
+              ]
             },
             {
               "id": "cam-bien-ap-suat",
               "name": "Cảm biến áp suất lốp TPMS",
               "price": 1290000,
-              "images": ["ph:Cảm biến áp suất lốp|#334155|#94a3b8", "ph:Màn hình năng lượng mặt trời|#1e293b|#cbd5e1"],
+              "images": [
+                "ph:Cảm biến áp suất lốp|#334155|#94a3b8",
+                "ph:Màn hình năng lượng mặt trời|#1e293b|#cbd5e1"
+              ],
               "shortDesc": "4 van cảm biến, màn hình sạc năng lượng mặt trời, cảnh báo non hơi tức thì.",
-              "specs": [{ "label": "Loại", "value": "Van ngoài" }, { "label": "Nguồn", "value": "Năng lượng mặt trời + USB" }, { "label": "Bảo hành", "value": "12 tháng" }],
+              "specs": [
+                {
+                  "label": "Loại",
+                  "value": "Van ngoài"
+                },
+                {
+                  "label": "Nguồn",
+                  "value": "Năng lượng mặt trời + USB"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "12 tháng"
+                }
+              ],
               "variants": []
             }
           ]
@@ -309,30 +771,162 @@
               "id": "boc-ghe-da",
               "name": "Bọc ghế da Nappa may đo",
               "price": 4500000,
-              "images": ["ph:Bọc ghế da Nappa|#7f1d1d|#1e293b", "ph:Đường chỉ kép|#991b1b|#334155", "ph:Hoàn thiện cabin|#450a0a|#475569"],
+              "images": [
+                "ph:Bọc ghế da Nappa|#7f1d1d|#1e293b",
+                "ph:Đường chỉ kép|#991b1b|#334155",
+                "ph:Hoàn thiện cabin|#450a0a|#475569"
+              ],
               "shortDesc": "Da Nappa nhập khẩu, may đo theo khuôn từng dòng xe, đường chỉ kép chắc chắn.",
-              "specs": [{ "label": "Chất liệu", "value": "Da Nappa" }, { "label": "Thời gian thi công", "value": "1 ngày" }, { "label": "Bảo hành", "value": "24 tháng" }],
-              "variants": [{ "name": "Màu", "options": ["Đen", "Nâu bò", "Kem"] }],
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Da Nappa"
+                },
+                {
+                  "label": "Thời gian thi công",
+                  "value": "1 ngày"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "24 tháng"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Đen",
+                    "Nâu bò",
+                    "Kem"
+                  ]
+                }
+              ],
               "compatibleModels": [
-                { "brand": "Toyota", "model": "Vios", "years": [2019, 2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Toyota", "model": "Corolla Cross", "years": [2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Hyundai", "model": "Accent", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Kia", "model": "Seltos", "years": [2020, 2021, 2022, 2023, 2024] }
+                {
+                  "brand": "Toyota",
+                  "model": "Vios",
+                  "years": [
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Toyota",
+                  "model": "Corolla Cross",
+                  "years": [
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Hyundai",
+                  "model": "Accent",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Kia",
+                  "model": "Seltos",
+                  "years": [
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
               ]
             },
             {
               "id": "tham-san-5d",
               "name": "Thảm sàn 5D chống nước",
               "price": 1650000,
-              "images": ["ph:Thảm sàn 5D|#1f2937|#6b7280", "ph:Ôm sát sàn xe|#111827|#9ca3af"],
+              "images": [
+                "ph:Thảm sàn 5D|#1f2937|#6b7280",
+                "ph:Ôm sát sàn xe|#111827|#9ca3af"
+              ],
               "shortDesc": "Ôm khít sàn theo khuôn, chống nước tuyệt đối, dễ vệ sinh.",
-              "specs": [{ "label": "Chất liệu", "value": "Da PU + lót cao su" }, { "label": "Bảo hành", "value": "12 tháng" }],
-              "variants": [{ "name": "Màu", "options": ["Đen chỉ đỏ", "Đen chỉ be"] }],
+              "specs": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Da PU + lót cao su"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "12 tháng"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Màu",
+                  "options": [
+                    "Đen chỉ đỏ",
+                    "Đen chỉ be"
+                  ]
+                }
+              ],
               "compatibleModels": [
-                { "brand": "Toyota", "model": "Vios", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Mazda", "model": "CX-5", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Mazda", "model": "Mazda3", "years": [2019, 2020, 2021, 2022, 2023, 2024] },
-                { "brand": "Hyundai", "model": "Creta", "years": [2022, 2023, 2024] }
+                {
+                  "brand": "Toyota",
+                  "model": "Vios",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Mazda",
+                  "model": "CX-5",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Mazda",
+                  "model": "Mazda3",
+                  "years": [
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "brand": "Hyundai",
+                  "model": "Creta",
+                  "years": [
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
               ]
             }
           ]
@@ -347,19 +941,68 @@
               "name": "Phủ ceramic 9H",
               "price": 3900000,
               "badge": "Ưu đãi",
-              "images": ["ph:Phủ ceramic 9H|#0f172a|#3b82f6", "ph:Hiệu ứng lá sen|#1e3a8a|#93c5fd"],
+              "images": [
+                "ph:Phủ ceramic 9H|#0f172a|#3b82f6",
+                "ph:Hiệu ứng lá sen|#1e3a8a|#93c5fd"
+              ],
               "shortDesc": "Lớp phủ 9H bóng sâu, chống bám nước và tia UV, bền đến 3 năm.",
-              "specs": [{ "label": "Độ cứng", "value": "9H" }, { "label": "Thời gian thi công", "value": "1–2 ngày" }, { "label": "Bảo hành", "value": "36 tháng" }],
-              "variants": [{ "name": "Kích thước xe", "options": ["Sedan / Hatchback", "SUV 5–7 chỗ (+800.000đ)"] }]
+              "specs": [
+                {
+                  "label": "Độ cứng",
+                  "value": "9H"
+                },
+                {
+                  "label": "Thời gian thi công",
+                  "value": "1–2 ngày"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "36 tháng"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Kích thước xe",
+                  "options": [
+                    "Sedan / Hatchback",
+                    "SUV 5–7 chỗ (+800.000đ)"
+                  ]
+                }
+              ]
             },
             {
               "id": "phim-cach-nhiet",
               "name": "Phim cách nhiệt toàn xe",
               "price": 3500000,
-              "images": ["ph:Phim cách nhiệt|#1e293b|#64748b", "ph:Cản 99% UV|#0f172a|#475569"],
+              "images": [
+                "ph:Phim cách nhiệt|#1e293b|#64748b",
+                "ph:Cản 99% UV|#0f172a|#475569"
+              ],
               "shortDesc": "Cản 99% tia UV, giảm nhiệt cabin rõ rệt, không nhiễu sóng GPS.",
-              "specs": [{ "label": "Cản UV", "value": "99%" }, { "label": "Cản nhiệt", "value": "Đến 60%" }, { "label": "Bảo hành", "value": "60 tháng" }],
-              "variants": [{ "name": "Độ tối", "options": ["Sáng 70%", "Trung bình 35%", "Tối 15%"] }]
+              "specs": [
+                {
+                  "label": "Cản UV",
+                  "value": "99%"
+                },
+                {
+                  "label": "Cản nhiệt",
+                  "value": "Đến 60%"
+                },
+                {
+                  "label": "Bảo hành",
+                  "value": "60 tháng"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Độ tối",
+                  "options": [
+                    "Sáng 70%",
+                    "Trung bình 35%",
+                    "Tối 15%"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -367,13 +1010,110 @@
       "moduleConfig": {
         "auto": {
           "carBrands": [
-            { "brand": "Toyota", "models": [{ "name": "Vios", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] }, { "name": "Corolla Cross", "years": [2020, 2021, 2022, 2023, 2024] }] },
-            { "brand": "Hyundai", "models": [{ "name": "Accent", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] }, { "name": "Creta", "years": [2022, 2023, 2024] }] },
-            { "brand": "Mazda", "models": [{ "name": "CX-5", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024] }, { "name": "Mazda3", "years": [2019, 2020, 2021, 2022, 2023, 2024] }] },
-            { "brand": "Kia", "models": [{ "name": "Seltos", "years": [2020, 2021, 2022, 2023, 2024] }] }
+            {
+              "brand": "Toyota",
+              "models": [
+                {
+                  "name": "Vios",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "name": "Corolla Cross",
+                  "years": [
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
+              ]
+            },
+            {
+              "brand": "Hyundai",
+              "models": [
+                {
+                  "name": "Accent",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "name": "Creta",
+                  "years": [
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
+              ]
+            },
+            {
+              "brand": "Mazda",
+              "models": [
+                {
+                  "name": "CX-5",
+                  "years": [
+                    2018,
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                },
+                {
+                  "name": "Mazda3",
+                  "years": [
+                    2019,
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
+              ]
+            },
+            {
+              "brand": "Kia",
+              "models": [
+                {
+                  "name": "Seltos",
+                  "years": [
+                    2020,
+                    2021,
+                    2022,
+                    2023,
+                    2024
+                  ]
+                }
+              ]
+            }
           ],
           "warrantyNote": "Bảo hành điện tử theo biển số (demo). Lỗi do nhà sản xuất đổi mới trong 30 ngày.",
-          "installSlots": ["08:30", "10:00", "13:30", "15:00", "16:30"],
+          "installSlots": [
+            "08:30",
+            "10:00",
+            "13:30",
+            "15:00",
+            "16:30"
+          ],
           "garageAddressDemo": "Gara AutoCare Pro (DEMO) – 789 Đại lộ Mẫu"
         }
       }
@@ -382,7 +1122,11 @@
       "industry": "cleaning-service",
       "activeModule": "ServiceQuote",
       "framePreset": "landscape",
-      "theme": { "primaryColor": "#0284c7", "accentColor": "#16a34a", "backgroundStyle": "fresh" },
+      "theme": {
+        "primaryColor": "#0284c7",
+        "accentColor": "#16a34a",
+        "backgroundStyle": "fresh"
+      },
       "brand": {
         "name": "Sạch Xanh Home (DEMO)",
         "slogan": "Báo giá trước – Không phát sinh – Sạch mới thanh toán",
@@ -410,9 +1154,25 @@
               "price": 300000,
               "unitPricePerSqm": 12000,
               "badge": "Phổ biến",
-              "images": ["ph:Phòng khách sạch sẽ|#0284c7|#86efac", "ph:Lau kính – lau sàn|#0369a1|#bae6fd"],
+              "images": [
+                "ph:Phòng khách sạch sẽ|#0284c7|#86efac",
+                "ph:Lau kính – lau sàn|#0369a1|#bae6fd"
+              ],
               "shortDesc": "Quét hút bụi, lau sàn, lau kính, vệ sinh bếp và nhà tắm. Phù hợp căn hộ, nhà phố.",
-              "specs": [{ "label": "Nhân sự", "value": "1–2 người" }, { "label": "Thời gian", "value": "2–4 giờ" }, { "label": "Hóa chất", "value": "An toàn cho trẻ nhỏ & thú cưng" }],
+              "specs": [
+                {
+                  "label": "Nhân sự",
+                  "value": "1–2 người"
+                },
+                {
+                  "label": "Thời gian",
+                  "value": "2–4 giờ"
+                },
+                {
+                  "label": "Hóa chất",
+                  "value": "An toàn cho trẻ nhỏ & thú cưng"
+                }
+              ],
               "variants": []
             }
           ]
@@ -427,9 +1187,25 @@
               "name": "Tổng vệ sinh sau xây dựng / sửa chữa",
               "price": 1500000,
               "unitPricePerSqm": 25000,
-              "images": ["ph:Nhà mới bàn giao|#0ea5e9|#4ade80", "ph:Cạo sơn – tẩy xi măng|#0284c7|#a7f3d0"],
+              "images": [
+                "ph:Nhà mới bàn giao|#0ea5e9|#4ade80",
+                "ph:Cạo sơn – tẩy xi măng|#0284c7|#a7f3d0"
+              ],
               "shortDesc": "Cạo sơn, tẩy xi măng, hút bụi mịn, đánh bóng sàn. Máy móc chuyên dụng.",
-              "specs": [{ "label": "Nhân sự", "value": "3–6 người" }, { "label": "Thời gian", "value": "4–8 giờ" }, { "label": "Hóa chất", "value": "Chuyên dụng, không ăn mòn" }],
+              "specs": [
+                {
+                  "label": "Nhân sự",
+                  "value": "3–6 người"
+                },
+                {
+                  "label": "Thời gian",
+                  "value": "4–8 giờ"
+                },
+                {
+                  "label": "Hóa chất",
+                  "value": "Chuyên dụng, không ăn mòn"
+                }
+              ],
               "variants": []
             }
           ]
@@ -443,19 +1219,68 @@
               "id": "giat-sofa",
               "name": "Giặt sofa tại nhà",
               "price": 350000,
-              "images": ["ph:Giặt sofa hơi nước|#16a34a|#7dd3fc", "ph:Trước & sau khi giặt|#15803d|#bae6fd"],
+              "images": [
+                "ph:Giặt sofa hơi nước|#16a34a|#7dd3fc",
+                "ph:Trước & sau khi giặt|#15803d|#bae6fd"
+              ],
               "shortDesc": "Giặt hơi nước nóng, hút sâu bụi bẩn và mạt bụi, khô nhanh trong 4 giờ.",
-              "specs": [{ "label": "Nhân sự", "value": "2 người" }, { "label": "Thời gian", "value": "1–2 giờ" }, { "label": "Hóa chất", "value": "Hữu cơ, khử mùi" }],
-              "variants": [{ "name": "Loại", "options": ["Sofa 2 chỗ", "Sofa 3 chỗ", "Sofa góc L"] }]
+              "specs": [
+                {
+                  "label": "Nhân sự",
+                  "value": "2 người"
+                },
+                {
+                  "label": "Thời gian",
+                  "value": "1–2 giờ"
+                },
+                {
+                  "label": "Hóa chất",
+                  "value": "Hữu cơ, khử mùi"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Loại",
+                  "options": [
+                    "Sofa 2 chỗ",
+                    "Sofa 3 chỗ",
+                    "Sofa góc L"
+                  ]
+                }
+              ]
             },
             {
               "id": "giat-nem",
               "name": "Giặt nệm khử khuẩn",
               "price": 300000,
-              "images": ["ph:Giặt nệm khử khuẩn|#22c55e|#e0f2fe"],
+              "images": [
+                "ph:Giặt nệm khử khuẩn|#22c55e|#e0f2fe"
+              ],
               "shortDesc": "Diệt 99% mạt bụi và vi khuẩn bằng đèn UV, phù hợp gia đình có trẻ nhỏ.",
-              "specs": [{ "label": "Nhân sự", "value": "1–2 người" }, { "label": "Thời gian", "value": "1 giờ" }, { "label": "Hóa chất", "value": "Hữu cơ" }],
-              "variants": [{ "name": "Kích thước", "options": ["1m2", "1m6", "1m8"] }]
+              "specs": [
+                {
+                  "label": "Nhân sự",
+                  "value": "1–2 người"
+                },
+                {
+                  "label": "Thời gian",
+                  "value": "1 giờ"
+                },
+                {
+                  "label": "Hóa chất",
+                  "value": "Hữu cơ"
+                }
+              ],
+              "variants": [
+                {
+                  "name": "Kích thước",
+                  "options": [
+                    "1m2",
+                    "1m6",
+                    "1m8"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -469,9 +1294,25 @@
               "name": "Vệ sinh văn phòng trọn gói",
               "price": 800000,
               "unitPricePerSqm": 10000,
-              "images": ["ph:Văn phòng gọn gàng|#0369a1|#86efac", "ph:Lau bàn – hút thảm|#075985|#bbf7d0"],
+              "images": [
+                "ph:Văn phòng gọn gàng|#0369a1|#86efac",
+                "ph:Lau bàn – hút thảm|#075985|#bbf7d0"
+              ],
               "shortDesc": "Vệ sinh bàn ghế, hút thảm, lau kính, khu pantry và WC. Làm ngoài giờ hành chính.",
-              "specs": [{ "label": "Nhân sự", "value": "2–4 người" }, { "label": "Thời gian", "value": "Ngoài giờ hành chính" }, { "label": "Hóa chất", "value": "Không mùi" }],
+              "specs": [
+                {
+                  "label": "Nhân sự",
+                  "value": "2–4 người"
+                },
+                {
+                  "label": "Thời gian",
+                  "value": "Ngoài giờ hành chính"
+                },
+                {
+                  "label": "Hóa chất",
+                  "value": "Không mùi"
+                }
+              ],
               "variants": []
             }
           ]
@@ -483,14 +1324,386 @@
           "maxArea": 300,
           "areaStep": 5,
           "roomPackages": [
-            { "id": "studio", "name": "Studio / 1 phòng ngủ", "rooms": 1, "price": 450000, "durationHours": 3 },
-            { "id": "2pn", "name": "Căn hộ 2 phòng ngủ", "rooms": 2, "price": 650000, "durationHours": 4 },
-            { "id": "3pn", "name": "Căn hộ 3 phòng ngủ", "rooms": 3, "price": 850000, "durationHours": 5 },
-            { "id": "nha-pho", "name": "Nhà phố 4+ phòng", "rooms": 4, "price": 1200000, "durationHours": 6 }
+            {
+              "id": "studio",
+              "name": "Studio / 1 phòng ngủ",
+              "rooms": 1,
+              "price": 450000,
+              "durationHours": 3
+            },
+            {
+              "id": "2pn",
+              "name": "Căn hộ 2 phòng ngủ",
+              "rooms": 2,
+              "price": 650000,
+              "durationHours": 4
+            },
+            {
+              "id": "3pn",
+              "name": "Căn hộ 3 phòng ngủ",
+              "rooms": 3,
+              "price": 850000,
+              "durationHours": 5
+            },
+            {
+              "id": "nha-pho",
+              "name": "Nhà phố 4+ phòng",
+              "rooms": 4,
+              "price": 1200000,
+              "durationHours": 6
+            }
           ],
-          "timeSlots": ["07:30", "09:00", "13:30", "15:30", "18:00"],
-          "processSteps": ["Khảo sát & báo giá trước", "Nhân viên đến đúng giờ, đủ dụng cụ", "Vệ sinh theo checklist từng khu vực", "Khách nghiệm thu – sạch mới thanh toán"],
-          "commitments": ["Báo giá trước, không phát sinh", "Nhân viên lý lịch rõ ràng, đồng phục", "Hóa chất an toàn cho trẻ nhỏ & thú cưng", "Làm lại miễn phí trong 24h nếu chưa sạch"]
+          "timeSlots": [
+            "07:30",
+            "09:00",
+            "13:30",
+            "15:30",
+            "18:00"
+          ],
+          "processSteps": [
+            "Khảo sát & báo giá trước",
+            "Nhân viên đến đúng giờ, đủ dụng cụ",
+            "Vệ sinh theo checklist từng khu vực",
+            "Khách nghiệm thu – sạch mới thanh toán"
+          ],
+          "commitments": [
+            "Báo giá trước, không phát sinh",
+            "Nhân viên lý lịch rõ ràng, đồng phục",
+            "Hóa chất an toàn cho trẻ nhỏ & thú cưng",
+            "Làm lại miễn phí trong 24h nếu chưa sạch"
+          ]
+        }
+      }
+    },
+    {
+      "industry": "spa-beauty",
+      "activeModule": "SpaBooking",
+      "framePreset": "portrait",
+      "theme": {
+        "primaryColor": "#be185d",
+        "accentColor": "#0d9488",
+        "backgroundStyle": "warm"
+      },
+      "brand": {
+        "name": "An Nhiên Spa (DEMO)",
+        "slogan": "Thư giãn trọn vẹn – Đặt lịch không phải chờ",
+        "description": "Massage body, gội đầu dưỡng sinh và làm nail trong không gian yên tĩnh, sạch sẽ.",
+        "phoneDemo": "0900 000 555",
+        "zaloDemo": "0900 000 555",
+        "addressDemo": "25 Đường Mẫu, Quận Demo, TP. Mẫu",
+        "openingHours": "09:00 – 21:00 mỗi ngày"
+      },
+      "hero": {
+        "title": "Dành một giờ cho chính mình",
+        "subtitle": "Chọn dịch vụ, xem ngay giờ còn trống và đặt lịch trong 30 giây. Đến nơi là được phục vụ, không phải chờ.",
+        "ctaLabel": "Đặt lịch ngay",
+        "secondaryCtaLabel": "Xem dịch vụ"
+      },
+      "productLines": [
+        {
+          "id": "massage",
+          "name": "Massage body",
+          "tagline": "Giãn cơ – ngủ ngon",
+          "items": [
+            {
+              "id": "massage-body",
+              "name": "Massage body thư giãn",
+              "price": 350000,
+              "badge": "Phổ biến",
+              "images": [
+                "/products/spa-massage-body.jpg",
+                "/products/spa-phong-massage.jpg"
+              ],
+              "shortDesc": "Massage toàn thân với tinh dầu thiên nhiên, giảm mỏi vai gáy và lưng.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "60 phút"
+                },
+                {
+                  "label": "Tinh dầu",
+                  "value": "Sả chanh / Oải hương"
+                }
+              ],
+              "variants": []
+            },
+            {
+              "id": "massage-da-nong",
+              "name": "Massage đá nóng",
+              "price": 480000,
+              "images": [
+                "/products/spa-da-nong.jpg"
+              ],
+              "shortDesc": "Đá bazan làm ấm, kết hợp bấm huyệt giúp lưu thông khí huyết.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "90 phút"
+                },
+                {
+                  "label": "Phù hợp",
+                  "value": "Người hay đau mỏi"
+                }
+              ],
+              "variants": []
+            }
+          ]
+        },
+        {
+          "id": "goi-dau",
+          "name": "Gội đầu dưỡng sinh",
+          "tagline": "Thư thái từ mái tóc",
+          "items": [
+            {
+              "id": "goi-dau-duong-sinh",
+              "name": "Gội đầu dưỡng sinh",
+              "price": 180000,
+              "badge": "Bán chạy",
+              "images": [
+                "/products/spa-goi-duong-sinh.jpg"
+              ],
+              "shortDesc": "Gội thảo dược, massage đầu – cổ – vai gáy, đắp mặt nạ thư giãn.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "45 phút"
+                },
+                {
+                  "label": "Thảo dược",
+                  "value": "Bồ kết, hương nhu"
+                }
+              ],
+              "variants": []
+            },
+            {
+              "id": "goi-dau-thuong",
+              "name": "Gội sấy nhanh",
+              "price": 80000,
+              "images": [
+                "/products/spa-goi-say.jpg"
+              ],
+              "shortDesc": "Gội sạch, sấy tạo kiểu nhẹ cho ngày bận rộn.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "30 phút"
+                }
+              ],
+              "variants": []
+            }
+          ]
+        },
+        {
+          "id": "nail",
+          "name": "Làm nail",
+          "tagline": "Đôi tay xinh mỗi ngày",
+          "items": [
+            {
+              "id": "nail-tay",
+              "name": "Sơn gel tay",
+              "price": 150000,
+              "images": [
+                "/products/spa-nail-tay.jpg"
+              ],
+              "shortDesc": "Cắt da, dũa form, sơn gel bền màu 3–4 tuần.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "45 phút"
+                },
+                {
+                  "label": "Bảng màu",
+                  "value": "Hơn 100 màu"
+                }
+              ],
+              "variants": []
+            },
+            {
+              "id": "nail-chan",
+              "name": "Chăm sóc & sơn chân",
+              "price": 170000,
+              "images": [
+                "/products/spa-nail-chan.jpg"
+              ],
+              "shortDesc": "Ngâm chân thảo dược, chà gót, cắt da và sơn gel.",
+              "specs": [
+                {
+                  "label": "Thời gian",
+                  "value": "45 phút"
+                }
+              ],
+              "variants": []
+            }
+          ]
+        }
+      ],
+      "moduleConfig": {
+        "spa": {
+          "openTime": "09:00",
+          "closeTime": "21:00",
+          "slotStepMin": 30,
+          "cleanupMin": 10,
+          "resourceTypes": [
+            {
+              "id": "giuong-massage",
+              "name": "Giường massage"
+            },
+            {
+              "id": "giuong-goi",
+              "name": "Giường gội"
+            },
+            {
+              "id": "ghe-nail",
+              "name": "Ghế nail"
+            }
+          ],
+          "resources": [
+            {
+              "id": "gm1",
+              "name": "Giường massage 1",
+              "type": "giuong-massage"
+            },
+            {
+              "id": "gm2",
+              "name": "Giường massage 2",
+              "type": "giuong-massage"
+            },
+            {
+              "id": "gg1",
+              "name": "Giường gội",
+              "type": "giuong-goi"
+            },
+            {
+              "id": "gn1",
+              "name": "Ghế nail",
+              "type": "ghe-nail"
+            }
+          ],
+          "staff": [
+            {
+              "id": "nv-lan",
+              "name": "KTV Lan",
+              "skills": [
+                "massage-body",
+                "massage-da-nong",
+                "goi-dau-duong-sinh",
+                "goi-dau-thuong"
+              ]
+            },
+            {
+              "id": "nv-mai",
+              "name": "KTV Mai",
+              "skills": [
+                "massage-body",
+                "massage-da-nong",
+                "goi-dau-duong-sinh"
+              ]
+            },
+            {
+              "id": "nv-hoa",
+              "name": "KTV Hoa",
+              "skills": [
+                "nail-tay",
+                "nail-chan"
+              ]
+            },
+            {
+              "id": "nv-thu",
+              "name": "KTV Thu",
+              "skills": [
+                "massage-body",
+                "nail-tay",
+                "nail-chan"
+              ]
+            },
+            {
+              "id": "nv-ngoc",
+              "name": "KTV Ngọc",
+              "skills": [
+                "goi-dau-duong-sinh",
+                "goi-dau-thuong",
+                "nail-tay"
+              ]
+            }
+          ],
+          "services": [
+            {
+              "itemId": "massage-body",
+              "durationMin": 60,
+              "resourceType": "giuong-massage",
+              "aliases": [
+                "massage body",
+                "mát xa body",
+                "massage",
+                "mát xa",
+                "mát-xa",
+                "body"
+              ]
+            },
+            {
+              "itemId": "massage-da-nong",
+              "durationMin": 90,
+              "resourceType": "giuong-massage",
+              "aliases": [
+                "đá nóng",
+                "massage đá",
+                "mát xa đá"
+              ]
+            },
+            {
+              "itemId": "goi-dau-duong-sinh",
+              "durationMin": 45,
+              "resourceType": "giuong-goi",
+              "aliases": [
+                "gội đầu dưỡng sinh",
+                "dưỡng sinh",
+                "gội đầu",
+                "gội"
+              ]
+            },
+            {
+              "itemId": "goi-dau-thuong",
+              "durationMin": 30,
+              "resourceType": "giuong-goi",
+              "aliases": [
+                "gội sấy",
+                "gội nhanh",
+                "sấy tóc"
+              ]
+            },
+            {
+              "itemId": "nail-tay",
+              "durationMin": 45,
+              "resourceType": "ghe-nail",
+              "aliases": [
+                "nail tay",
+                "sơn tay",
+                "móng tay",
+                "sơn gel tay",
+                "làm nail",
+                "nail",
+                "sơn móng"
+              ]
+            },
+            {
+              "itemId": "nail-chan",
+              "durationMin": 45,
+              "resourceType": "ghe-nail",
+              "aliases": [
+                "nail chân",
+                "móng chân",
+                "sơn chân",
+                "chăm sóc chân",
+                "làm chân"
+              ]
+            }
+          ],
+          "commitments": [
+            "Chỉ hiện giờ còn giường & còn kỹ thuật viên",
+            "Spa gọi xác nhận trong vài phút",
+            "Khăn, ga thay mới cho từng khách",
+            "Đổi giờ miễn phí trước 2 tiếng"
+          ]
         }
       }
     }

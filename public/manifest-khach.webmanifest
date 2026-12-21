@@ -1,0 +1,14 @@
+{
+  "name": "Đặt lịch spa",
+  "short_name": "Đặt lịch",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#be185d",
+  "lang": "vi",
+  "icons": [
+    { "src": "/icons/khach-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/khach-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -2,7 +2,15 @@
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Cài lên màn hình chính iPhone/Android như app (App.tsx đổi manifest khi vào #/admin) -->
+    <link id="app-manifest" rel="manifest" href="/manifest-khach.webmanifest" />
+    <link id="app-icon" rel="apple-touch-icon" href="/icons/khach-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta id="app-title" name="apple-mobile-web-app-title" content="Đặt lịch" />
+    <meta id="app-theme" name="theme-color" content="#be185d" />
     <meta name="robots" content="noindex" />
     <title>Website Demo Presale</title>
   </head>

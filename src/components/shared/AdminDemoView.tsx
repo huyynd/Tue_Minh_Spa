@@ -13,11 +13,13 @@ import {
   type OrderStatus,
 } from '../../utils/storage';
 import { formatVnd, variantText } from '../../utils/zalo';
+import SpaSchedulePanel from './SpaSchedulePanel';
 
 const STATUS_STYLE: Record<OrderStatus, string> = {
   'Mới': 'bg-amber-100 text-amber-800 ring-amber-300',
   'Đã xác nhận': 'bg-sky-100 text-sky-800 ring-sky-300',
   'Hoàn tất': 'bg-green-100 text-green-800 ring-green-300',
+  'Đã hủy': 'bg-neutral-100 text-neutral-500 ring-neutral-300',
 };
 
 export default function AdminDemoView({ sites }: { sites: SiteConfig[] }) {
@@ -45,7 +47,8 @@ export default function AdminDemoView({ sites }: { sites: SiteConfig[] }) {
 
   const shown = useMemo(() => (filter === 'all' ? orders : orders.filter((o) => o.industry === filter)), [orders, filter]);
   const counts = ORDER_STATUSES.map((s) => ({ s, n: shown.filter((o) => o.status === s).length }));
-  const revenue = shown.reduce((sum, o) => sum + o.total, 0);
+  const revenue = shown.filter((o) => o.status !== 'Đã hủy').reduce((sum, o) => sum + o.total, 0);
+  const spaSites = sites.filter((s) => s.moduleConfig.spa && (filter === 'all' || filter === s.industry));
 
   const clearAll = () => {
     if (window.confirm('Xóa sạch toàn bộ đơn hàng, lịch hẹn và giỏ hàng demo trên trình duyệt này?')) clearDemoData();
@@ -88,6 +91,8 @@ export default function AdminDemoView({ sites }: { sites: SiteConfig[] }) {
           </div>
         </div>
 
+        {spaSites.map((s) => <SpaSchedulePanel key={s.industry} site={s} orders={orders.filter((o) => o.industry === s.industry)} />)}
+
         {!shown.length ? (
           <div className="mt-8 rounded-2xl border-2 border-dashed bg-white p-10 text-center text-neutral-500">
             Chưa có đơn nào. Mở website trên một tab khác, đặt thử – đơn sẽ hiện ở đây ngay lập tức.
@@ -102,12 +107,12 @@ export default function AdminDemoView({ sites }: { sites: SiteConfig[] }) {
                   <span className="text-xs text-neutral-500">{o.shopName} · {new Date(o.createdAt).toLocaleString('vi-VN')}</span>
                   <button
                     onClick={() => updateOrderStatus(o.id, nextStatus(o.status))}
-                    disabled={o.status === 'Hoàn tất'}
+                    disabled={o.status === 'Hoàn tất' || o.status === 'Đã hủy'}
                     title="Bấm để chuyển trạng thái tiếp theo"
                     className={`ml-auto flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold ring-1 ${STATUS_STYLE[o.status]}`}
                   >
                     {o.status}
-                    {o.status !== 'Hoàn tất' && <><ChevronRight className="size-3" /> {nextStatus(o.status)}</>}
+                    {o.status !== 'Hoàn tất' && o.status !== 'Đã hủy' && <><ChevronRight className="size-3" /> {nextStatus(o.status)}</>}
                   </button>
                 </div>
                 <p className="mt-2 text-sm">

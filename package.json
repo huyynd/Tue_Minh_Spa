@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "spa": "node server/spa-server.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.89.0",

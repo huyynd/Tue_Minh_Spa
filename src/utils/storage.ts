@@ -6,16 +6,77 @@ const ORDERS_KEY = `${PREFIX}orders`;
 const INDUSTRY_KEY = `${PREFIX}industry`;
 const ORDERS_EVENT = 'presale-demo:orders-changed';
 
-export type OrderStatus = 'Mới' | 'Đã xác nhận' | 'Hoàn tất';
+export type OrderStatus = 'Mới' | 'Đã xác nhận' | 'Hoàn tất' | 'Đã hủy';
 export const ORDER_STATUSES: OrderStatus[] = ['Mới', 'Đã xác nhận', 'Hoàn tất'];
 
-export type OrderKind = 'order' | 'booking' | 'install' | 'quote';
+export type OrderKind = 'order' | 'booking' | 'install' | 'quote' | 'spa' | 'block';
 export const ORDER_KIND_LABELS: Record<OrderKind, string> = {
   order: 'Đơn hàng',
   booking: 'Đặt bàn',
   install: 'Lịch lắp đặt',
   quote: 'Lịch dịch vụ',
+  spa: 'Lịch spa',
+  block: 'Khoá lịch',
 };
+
+/** Mã giả cho chặng khoá lịch: không chiếm nhân viên/giường nào khác. */
+export const NONE = '__none';
+
+/** Một chặng dịch vụ spa đã gán nhân viên + giường. Thời gian tính bằng phút từ 00:00. */
+export interface SpaSegment {
+  itemId: string;
+  name: string;
+  start: number;
+  end: number;
+  staffId: string;
+  resourceId: string;
+}
+
+export type Pressure = '' | 'Nhẹ' | 'Vừa' | 'Mạnh';
+export const PRESSURES: Pressure[] = ['Nhẹ', 'Vừa', 'Mạnh'];
+
+/** Khách spa, quản lý theo số điện thoại. */
+export interface SpaCustomer {
+  phone: string;
+  name: string;
+  /** lực massage ưa thích */
+  pressure: Pressure;
+  /** ghi chú: da nhạy cảm, dị ứng tinh dầu, thích KTV nào… */
+  notes: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+/** Chuẩn hóa SĐT: chỉ giữ số, +84/84 → 0. */
+export const normPhone = (s: string) => {
+  const d = s.replace(/\D/g, '');
+  return d.startsWith('84') && d.length >= 11 ? '0' + d.slice(2) : d;
+};
+
+const CUSTOMERS_KEY = `${PREFIX}customers`;
+export const loadCustomers = () => read<Record<string, SpaCustomer>>(CUSTOMERS_KEY, {});
+export function saveCustomerLocal(c: Partial<SpaCustomer> & { phone: string }): SpaCustomer {
+  const all = loadCustomers();
+  const phone = normPhone(c.phone);
+  const now = new Date().toISOString();
+  const prev = all[phone];
+  const next: SpaCustomer = {
+    phone,
+    name: c.name ?? prev?.name ?? '',
+    pressure: c.pressure ?? prev?.pressure ?? '',
+    notes: c.notes ?? prev?.notes ?? '',
+    createdAt: prev?.createdAt ?? now,
+    updatedAt: now,
+  };
+  write(CUSTOMERS_KEY, { ...all, [phone]: next });
+  notify();
+  return next;
+}
+
+export interface SpaBookingData {
+  date: string;
+  segments: SpaSegment[];
+}
 
 export interface CartLine {
   key: string;
@@ -41,6 +102,9 @@ export interface DemoOrder {
   total: number;
   details: Record<string, string>;
   status: OrderStatus;
+  spa?: SpaBookingData;
+  /** ai đã làm gì với lịch (chỉ chế độ máy chủ) */
+  log?: { at: string; by: string; act: string }[];
   isDemo: true;
 }
 
@@ -101,6 +165,15 @@ export function updateOrderStatus(id: string, status: OrderStatus) {
   write(
     ORDERS_KEY,
     loadOrders().map((o) => (o.id === id ? { ...o, status } : o)),
+  );
+  notify();
+}
+
+/** Cập nhật lịch spa (đổi giờ) cùng phần mô tả hiển thị. */
+export function updateSpaBooking(id: string, spa: SpaBookingData, details: Record<string, string>) {
+  write(
+    ORDERS_KEY,
+    loadOrders().map((o) => (o.id === id ? { ...o, spa, details: { ...o.details, ...details } } : o)),
   );
   notify();
 }

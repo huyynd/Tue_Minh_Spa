@@ -1,6 +1,6 @@
-export type IndustryId = 'fnb-restaurant' | 'fashion-retail' | 'auto-parts' | 'cleaning-service';
+export type IndustryId = 'fnb-restaurant' | 'fashion-retail' | 'auto-parts' | 'cleaning-service' | 'spa-beauty';
 export type FramePreset = 'portrait' | 'square' | 'landscape';
-export type ActiveModule = 'FoodMenu' | 'FashionGrid' | 'AutoFinder' | 'ServiceQuote';
+export type ActiveModule = 'FoodMenu' | 'FashionGrid' | 'AutoFinder' | 'ServiceQuote' | 'SpaBooking';
 export type BackgroundStyle = 'warm' | 'minimal' | 'metal' | 'fresh';
 
 export interface Theme {
@@ -113,7 +113,48 @@ export interface CleaningModuleConfig {
   commitments: string[];
 }
 
+/** Spa: mỗi dịch vụ cần 1 nhân viên có kỹ năng + 1 chỗ (giường/ghế) đúng loại trong suốt thời gian làm. */
+export interface SpaResourceType {
+  id: string;
+  name: string;
+}
+
+export interface SpaResource {
+  id: string;
+  name: string;
+  type: string;
+}
+
+export interface SpaStaff {
+  id: string;
+  name: string;
+  /** id dịch vụ (ProductItem.id) nhân viên làm được */
+  skills: string[];
+}
+
+export interface SpaServiceRule {
+  itemId: string;
+  durationMin: number;
+  resourceType: string;
+  /** cách gọi khác để nhận giọng nói, vd ["mát xa", "massage body"] */
+  aliases?: string[];
+}
+
+export interface SpaModuleConfig {
+  openTime: string;
+  closeTime: string;
+  slotStepMin: number;
+  /** phút dọn giường/ghế sau mỗi lượt */
+  cleanupMin: number;
+  resourceTypes: SpaResourceType[];
+  resources: SpaResource[];
+  staff: SpaStaff[];
+  services: SpaServiceRule[];
+  commitments: string[];
+}
+
 export interface ModuleConfig {
+  spa?: SpaModuleConfig;
   food?: FoodModuleConfig;
   fashion?: FashionModuleConfig;
   auto?: AutoModuleConfig;
@@ -142,10 +183,11 @@ export const INDUSTRY_LABELS: Record<IndustryId, string> = {
   'fashion-retail': 'Thời trang',
   'auto-parts': 'Phụ kiện ô tô',
   'cleaning-service': 'Dịch vụ vệ sinh',
+  'spa-beauty': 'Spa / Làm đẹp',
 };
 
 const INDUSTRIES = Object.keys(INDUSTRY_LABELS) as IndustryId[];
-const MODULES: ActiveModule[] = ['FoodMenu', 'FashionGrid', 'AutoFinder', 'ServiceQuote'];
+const MODULES: ActiveModule[] = ['FoodMenu', 'FashionGrid', 'AutoFinder', 'ServiceQuote', 'SpaBooking'];
 const PRESETS: FramePreset[] = ['portrait', 'square', 'landscape'];
 
 /** Kiểm tra tối thiểu khi nạp JSON: báo lỗi rõ ràng thay vì vỡ giao diện. */

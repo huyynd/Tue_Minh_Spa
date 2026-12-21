@@ -174,6 +174,17 @@ export function ShowcaseModal() {
               </div>
             </div>
           ))}
+          {site.moduleConfig.spa ? (
+            <button
+              onClick={() => {
+                setViewItem(null);
+                window.dispatchEvent(new CustomEvent('spa:pick', { detail: item.id }));
+              }}
+              className="mt-auto rounded-xl bg-[var(--primary)] px-4 py-3 font-semibold text-white"
+            >
+              Đặt lịch dịch vụ này
+            </button>
+          ) : (<>
           <div className="flex items-center gap-3">
             <span className="text-sm font-medium">Số lượng</span>
             <div className="flex items-center rounded-lg border">
@@ -193,6 +204,7 @@ export function ShowcaseModal() {
           <button onClick={() => { add(); setCartOpen(true); }} className="text-sm text-neutral-500 underline">
             Thêm & mở giỏ hàng
           </button>
+          </>)}
         </div>
       </div>
     </div>

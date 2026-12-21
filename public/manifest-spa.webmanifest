@@ -1,0 +1,14 @@
+{
+  "name": "Lịch spa – Nhân viên",
+  "short_name": "Lịch spa",
+  "start_url": "/#/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#0d9488",
+  "lang": "vi",
+  "icons": [
+    { "src": "/icons/spa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/spa-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

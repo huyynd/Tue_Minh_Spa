@@ -3,3 +3,4 @@ client-assets/*
 node_modules/
 dist/
 .env*
+server/data/

@@ -8,9 +8,11 @@ export const SELECT_LINE_EVENT = 'presale:select-line';
 interface Props {
   industries: IndustryId[];
   onIndustryChange: (id: IndustryId) => void;
+  /** web thật của khách: ẩn nút vào trang quản lý */
+  live?: boolean;
 }
 
-export default function Header({ industries, onIndustryChange }: Props) {
+export default function Header({ industries, onIndustryChange, live }: Props) {
   const { site, cart, setCartOpen } = useShop();
   const count = cartCount(cart);
 
@@ -41,14 +43,14 @@ export default function Header({ industries, onIndustryChange }: Props) {
           <span className="hidden items-center gap-1 text-sm text-neutral-600 md:flex">
             <Phone className="size-4" /> {site.brand.phoneDemo}
           </span>
-          <a
+          {!live && <a
             href="#/admin"
             className="flex items-center gap-1 rounded-lg border border-neutral-200 px-3 py-2 text-xs font-medium hover:bg-neutral-50"
           >
             <LayoutDashboard className="size-4" />
             <span className="hidden sm:inline">Demo Admin</span>
-          </a>
-          <button
+          </a>}
+          {!site.moduleConfig.spa && <button
             onClick={() => setCartOpen(true)}
             className="relative flex items-center gap-1 rounded-lg bg-[var(--primary)] px-3 py-2 text-sm font-medium text-white"
           >
@@ -59,7 +61,7 @@ export default function Header({ industries, onIndustryChange }: Props) {
                 {count}
               </span>
             )}
-          </button>
+          </button>}
         </div>
       </div>
       <nav className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2 text-sm">
